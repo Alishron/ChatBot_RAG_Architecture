@@ -1,0 +1,7 @@
+Cricket is a bat-and-ball sport played between two teams, with eleven players in each team, on a field that has a central pitch. One team bats to score runs while the other team bowls and fields to stop them.
+ Runs are scored when batters hit the ball and run between the two ends of the pitch, or by hitting the ball to the boundary. 
+ A boundary scores four runs if the ball reaches or crosses the boundary after touching the ground, and six runs if the ball crosses the boundary without touching the ground. 
+ A batter is declared out if they are dismissed by methods such as bowled, caught, leg before wicket, run out, or stumped.
+  If a batter has not been dismissed, they are considered not out. An innings usually ends when ten batters are out or when the allotted number of overs is completed. 
+  Umpires are officials who control the match, apply the rules, and make decisions. 
+  Umpire gestures are used to communicate decisions, such as raising one finger to signal an out, spreading both arms horizontally to signal a wide ball, extending one arm horizontally to signal a no-ball, raising both arms above the head to signal a six, and waving one arm to signal a four.
